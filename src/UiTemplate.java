@@ -12,8 +12,9 @@ import static javafx.application.Application.launch;
       "Error: JavaFX runtime components are missing, and are required to run this application"
 
  */
+//FIXME use try catch blocks for error catching
 
-public class UiTemplate extends Application {
+public class UiTemplate {
 
 
     // Starting Ui So i can See how it looks visually... struggling to fin djavafx documents...
@@ -28,17 +29,14 @@ public class UiTemplate extends Application {
     }
 
     // this is an abstract method in application class. this is the window itself
+    /*
     @Override
     public void start(Stage stage) throws Exception {
 
     }
-
+*/
 
 }
 
-/*
-https://docs.oracle.com/en/java/java-components/javafx/26/docs/javafx.controls/javafx/scene/control/Button.html
 
-https://docs.oracle.com/en/java/java-components/javafx/26/docs/javafx.graphics/javafx/scene/canvas/Canvas.html
- */
 

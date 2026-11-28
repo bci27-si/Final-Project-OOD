@@ -1,8 +1,6 @@
 public class Highlighter extends UtensilFactory{
 
 
-
-
     @Override
     public String utensilWidth() {
         //this.width = 10;

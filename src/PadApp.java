@@ -1,38 +1,37 @@
 import javafx.application.*;
 
-
+// main class, single class from where everything begins.
+// Follows singleton principle from S.O.L.I.D
 
 public class PadApp {
 
     public static void main(String[] args) {
 
     // startup ui,
+        // start the fx ui here
+
+
+        //invoke-
+
+        //launch(args);
+
        /*
        connect logic of each parrt of template patt in ui classes
        should use constructor to keep values bc id want to use facade or decorator patt for that
-
-
         */
-
-        // start the fx ui here
-        //invoke-
-
-        launch(args);
-
-
-
     }
-/*
-    public static void main(String[] args) {
-
-        launch(args);
-
-    }
-//\IdeaProjects\Final-Project-OOD\--module-path "C:\Jpackages\javafx-sdk-26.0.1\lib" --add-modules javafx.controls,javafx.fxml,javafx.graphics
-*/
-
 
 }
+
+/*
+//\IdeaProjects\Final-Project-OOD\--module-path "C:\Jpackages\javafx-sdk-26.0.1\lib" --add-modules javafx.controls,javafx.fxml,javafx.graphics
+
+
+https://docs.oracle.com/en/java/java-components/javafx/26/docs/javafx.controls/javafx/scene/control/Button.html
+
+https://docs.oracle.com/en/java/java-components/javafx/26/docs/javafx.graphics/javafx/scene/canvas/Canvas.html
+
+ */
 
 /*
         Template pattern for pad variants
