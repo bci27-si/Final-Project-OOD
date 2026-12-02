@@ -80,7 +80,27 @@ public class UiClass extends Application {
             System.out.println("missing logic for closing the window");
         });
         stage.show();
+
+//FIXME move this logic when tested for function
+
+        public Boolean activeLayer() {
+
+            // check for canvas
+            try {
+                // use instanceof
+
+                if (canvas instanceof Canvas) {
+                    return true;
+                }
+
+            }
+            catch (Exception e) {
+
+            }
+            return;
+        }
     }
+
 }
 // ("")
     // probably will use decorator of facade for this ui. Canvas will be the sort of main baby

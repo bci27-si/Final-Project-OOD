@@ -1,3 +1,5 @@
+import java.awt.*;
+
 public class PadTemplate {
 
     private boolean hasGrid;
@@ -11,6 +13,9 @@ public class PadTemplate {
 
     private int padWidth;
     private int padHeight;
+
+    private static String pad;
+    // type of canvas
 
 
     /*
@@ -55,6 +60,7 @@ public class PadTemplate {
     public void setHasLines(boolean hasLines){
         this.hasLines = hasLines;
     }
+
 
 
 
