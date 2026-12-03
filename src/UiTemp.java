@@ -6,7 +6,7 @@ import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.layout.Pane;
 import javafx.stage.Stage;
 
-public class UiDecorator extends Application {
+public class UiTemp extends Application {
 
     /// ***** proposed plan; *****
     /// use decorator.
