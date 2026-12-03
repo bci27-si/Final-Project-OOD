@@ -26,6 +26,8 @@ public class MyToolbar extends UiDecorator {
         Button LB3 = new Button("Tool 3");
         Button LB4 = new Button("Tool 4");
         Button LB5 = new Button("Undo");
+        Button LB6 = new Button("Redo");
+        Button LB7 = new Button("Erase");
 
 // add the tools for
         tool.getChildren().addAll(LB1, LB2, LB3, LB4, LB5);
