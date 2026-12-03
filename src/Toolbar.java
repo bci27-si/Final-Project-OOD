@@ -1,5 +1,6 @@
 import javafx.scene.control.Button;
 import javafx.scene.control.Slider;
+import javafx.scene.layout.Pane;
 
 public class Toolbar extends UiDecorator {
 
@@ -10,6 +11,7 @@ public class Toolbar extends UiDecorator {
         //toolbar
         //FIXME Find something better thats same concept
 
+        Pane tools = new Pane();
         //all buttons here
 //FIXME Add buttons for all utensils
         // Pen, PenX, Highlighter, HighlighterX
@@ -18,6 +20,9 @@ public class Toolbar extends UiDecorator {
         Button LB3 = new Button("Tool 3");
         Button LB4 = new Button("Tool 4");
         Button LB5 = new Button("Undo");
+
+// add the tools for
+        tools.getChildren().addAll(LB1, LB2, LB3, LB4, LB5);
 
 
         //listner for button 1

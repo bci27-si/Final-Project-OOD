@@ -1,4 +1,6 @@
+
 import javafx.application.Application;
+import javafx.scene.Scene;
 import javafx.scene.canvas.Canvas;
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.layout.Pane;
@@ -22,42 +24,42 @@ public class UiDecorator extends Application {
         //stage is the windwow
         stage.setTitle("PAD APP");
         stage.setResizable(true);
-        //in case of another java fx package problem...
-        // C:\Users\NAME\.jdks\jdk-27.0.1.1\lib
-        // C:\Jpackages\javafx-sdk-26.0.1\lib
 
         //scene takes care of content area inside the window
         // Pane-- something to place everything on in the stage container
         Pane root = new Pane();
 
-        // create the pad object to get dimensions from
-
-        // create a layout
-
+        // move logic to pad to set dimensions on
         // Set the size of tha main window
-        //Scene scene = new Scene(mainStage, 700, 800);
+        Scene scene = new Scene(root, 700, 800);
 
+        stage.setScene(scene);
         // create a canvas
         // below is the javafx canvas - get pad size with getter question
         Canvas canvas = new Canvas(800, 600);
         root.getChildren().add(canvas);
 
+        // create a layout
+
+        //FIXME use the same size of the scene for stage and canvas. not siddferent avls
+
+
         // add to mainstage [window]
 
         GraphicsContext gc = canvas.getGraphicsContext2D();
+
         //canvas.contains();
         //canvas.add();
-        //canvas.paint(); graphics g
-
 
         // this is cool
         stage.setOnCloseRequest(e -> {
             System.out.println("missing logic for closing the window");
         });
         stage.show();
-
+    }
+}
 //FIXME move this logic when tested for function
-
+/*
         public Boolean activeLayer() {
 
             // check for canvas
@@ -74,9 +76,9 @@ public class UiDecorator extends Application {
             }
             return;
         }
-    }
+*/
 
-}
+
 // ("")
     // probably will use decorator of facade for this ui. Canvas will be the sort of main baby
 
@@ -140,4 +142,8 @@ public UiTemplate() {
       "Error: JavaFX runtime components are missing, and are required to run this application"
 
  */
+
+//in case of another java fx package problem...
+// C:\Users\NAME\.jdks\jdk-27.0.1.1\lib
+// C:\Jpackages\javafx-sdk-26.0.1\lib
 

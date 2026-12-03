@@ -1,3 +1,5 @@
+import javafx.scene.canvas.GraphicsContext;
+
 /**
  * Utensil Template parent class, contains methods:
  * String makeUtensil()
@@ -17,16 +19,16 @@ public abstract class UtensilTemplate {
     /*
     line width - stroke attribute graphics context javafx
      */
-    public String makeUtensil(){
+    public String makeUtensil(GraphicsContext gc){
 
-        utensilWidth();
-        utensilTransparency();
+        utensilWidth(gc);
+        utensilTransparency(gc);
 
         return "Utensil: Width: " + width + " Transparency: " + transparency;
     }
 
-    public abstract String utensilWidth();
-    public abstract String utensilTransparency();
+    public abstract String utensilWidth(GraphicsContext gc);
+    public abstract String utensilTransparency(GraphicsContext gc);
 
     //=========================
 
