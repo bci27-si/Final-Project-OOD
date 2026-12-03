@@ -1,13 +1,10 @@
 import javafx.application.Application;
-import javafx.scene.Scene;
 import javafx.scene.canvas.Canvas;
 import javafx.scene.canvas.GraphicsContext;
-import javafx.scene.control.Button;
-import javafx.scene.control.Slider;
 import javafx.scene.layout.Pane;
 import javafx.stage.Stage;
 
-public class UiClass extends Application {
+public class UiDecorator extends Application {
 
     /// ***** proposed plan; *****
     /// use decorator.
@@ -52,28 +49,6 @@ public class UiClass extends Application {
         //canvas.add();
         //canvas.paint(); graphics g
 
-        //toolbar
-        //FIXME Find something better thats same concept
-
-        //all buttons here
-//FIXME Add buttons for all utensils
-        // Pen, PenX, Highlighter, HighlighterX
-        Button LB1 = new Button("Tool 1");
-        Button LB2 = new Button("Tool 2");
-        Button LB3 = new Button("Tool 3");
-        Button LB4 = new Button("Tool 4");
-        Button LB5 = new Button("Undo");
-
-
-        // Possible future updates-- Button(String text, Node icon);
-
-
-        // container for slider
-        // probably not necessary
-
-        //slider
-        Slider slider = new Slider();
-
 
         // this is cool
         stage.setOnCloseRequest(e -> {
@@ -111,6 +86,7 @@ public class UiClass extends Application {
 
     /*
 
+
     JavaFx Components I will be using in priority coding order:
 
             - Canvas
@@ -145,4 +121,23 @@ public class UiClass extends Application {
             - basic inspiration for javafx
                 https://youtu.be/FLkOX4Eez6o
 
+
+public UiTemplate() {
+        // constructor for Ui Components,
+        // make sure components for-- i think thats just for threading
+
+    }
+
      */
+
+/*
+
+- add javafx to the project as an sdk.
+- File > projectStructure > Library > add "the library from its directory"
+
+ CHANGE THE SCOPE OF THE DEPENDENCY to "Provided"
+ then go to modules and add the module. if you dno't this error will appear in terminal:
+      "Error: JavaFX runtime components are missing, and are required to run this application"
+
+ */
+
