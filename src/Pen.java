@@ -3,7 +3,6 @@ import javafx.scene.canvas.GraphicsContext;
 public class Pen extends UtensilTemplate {
 
 
-
     public Pen(GraphicsContext gc) {
 
         super(gc);
@@ -13,7 +12,7 @@ public class Pen extends UtensilTemplate {
     @Override
     public String utensilWidth() {
         // in px, scale of 100
-        this.width = 3.0;
+        this.width = 300.0;
 
         return "Pen class wdt";//"DEFAULT Utensil Width: ";
     }

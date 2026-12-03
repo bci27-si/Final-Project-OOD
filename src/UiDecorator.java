@@ -56,6 +56,8 @@ public class UiDecorator extends Application {
         MyToolbar t =  new MyToolbar();
         t.MyBar(scene,gc);
 
+        root.getChildren().add(t.getTool());
+
         // create a layout
 
         //FIXME use the same size of the scene for stage and canvas. not siddferent avls

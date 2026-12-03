@@ -2,19 +2,24 @@ import javafx.scene.Scene;
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.control.Button;
 import javafx.scene.control.Slider;
+import javafx.scene.layout.HBox;
 import javafx.scene.layout.Pane;
 
 public class MyToolbar extends UiDecorator {
 
     private GraphicsContext gc;
-    public void MyBar(Scene scene, GraphicsContext gc) {
-        //toolbar
-        //FIXME Find something better thats same concept
+    Pane tool = new HBox(7);
+    //HBox toolbar = new HBox();
 
-        Pane tools = new Pane();
+
+    public Pane getTool() {
+
+        return tool;
+    }
+
+    public void MyBar(Scene scene, GraphicsContext gc) {
 
         //all buttons here
-//FIXME Add buttons for all utensils
         // Pen, PenX, Highlighter, HighlighterX
         Button LB1 = new Button("Tool 1");
         Button LB2 = new Button("Tool 2");
@@ -23,13 +28,9 @@ public class MyToolbar extends UiDecorator {
         Button LB5 = new Button("Undo");
 
 // add the tools for
-        tools.getChildren().addAll(LB1, LB2, LB3, LB4, LB5);
+        tool.getChildren().addAll(LB1, LB2, LB3, LB4, LB5);
 
         // Possible future updates-- Button(String text, Node icon);
-
-
-        // container for slider
-        // probably not necessary
 
         //slider
         Slider slider = new Slider();
@@ -55,7 +56,7 @@ public class MyToolbar extends UiDecorator {
         //listner for button 2
         LB2.setOnAction(e ->{
 
-            h.makeUtensil();
+            //h.makeUtensil();
 
             System.out.println("LB2 pressed");
         });
@@ -87,3 +88,20 @@ public class MyToolbar extends UiDecorator {
     }
 
 }
+/*
+
+for toolbar
+- pane for drag and drop
+- mouse event handler for drag and drop
+- orientation horiz or vertical for collapsing toolbar
+- add node for seperators between buttons
+- add buttons
+-
+
+
+- add slider
+- OPTIONS
+ set a static boolean for each of the four tools, and when the event handler
+
+
+ */
