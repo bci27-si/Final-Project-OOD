@@ -3,6 +3,10 @@ import javafx.scene.canvas.GraphicsContext;
 public class Highlighter extends UtensilTemplate {
 
 
+    public Highlighter(GraphicsContext gc) {
+        super(gc);
+    }
+
     @Override
     public String utensilWidth() {
         this.width = 10.0;

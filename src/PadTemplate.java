@@ -1,4 +1,3 @@
-import java.awt.*;
 
 public class PadTemplate {
 
@@ -26,16 +25,19 @@ public class PadTemplate {
      */
 
     public void displayBackground(){
+        // maybe swap this out for start method
 
     }
 
     public void createCanvas(){
+        // sets size (width, length)
+        // bg color, or img
 
     }
 
     public void useInput(){
 
-
+        // utensils handled here
     }
 
     public int gridSnap(){

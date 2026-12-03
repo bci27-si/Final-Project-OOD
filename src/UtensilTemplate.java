@@ -8,6 +8,10 @@ public abstract class UtensilTemplate {
     double width;
     double transparency;
 
+    public UtensilTemplate(GraphicsContext gc) {
+        this.gc = gc;
+    }
+
     //uses open closed principle. open to having new tools added without needing a redesign of one or more classes.
 
     /*

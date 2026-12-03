@@ -39,17 +39,26 @@ public class UiDecorator extends Application {
         Canvas canvas = new Canvas(800, 800);
         root.getChildren().add(canvas);
 
+
+        GraphicsContext gc = canvas.getGraphicsContext2D();
+
+        canvas.setOnMousePressed(e -> {
+            gc.beginPath();
+            gc.moveTo(e.getX(), e.getY());
+            gc.stroke();
+        });
+
+        canvas.setOnMouseDragged(e -> {
+            gc.lineTo(e.getX(), e.getY());
+            gc.stroke();
+        });
+
         MyToolbar t =  new MyToolbar();
-        t.MyBar(scene);
+        t.MyBar(scene,gc);
 
         // create a layout
 
         //FIXME use the same size of the scene for stage and canvas. not siddferent avls
-
-
-        // add to mainstage [window]
-
-        GraphicsContext gc = canvas.getGraphicsContext2D();
 
         //canvas.contains();
         //canvas.add();

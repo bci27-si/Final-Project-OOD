@@ -6,13 +6,12 @@ import javafx.scene.layout.Pane;
 
 public class MyToolbar extends UiDecorator {
 
-
-    public void MyBar(Scene scene) {
+    private GraphicsContext gc;
+    public void MyBar(Scene scene, GraphicsContext gc) {
         //toolbar
         //FIXME Find something better thats same concept
 
         Pane tools = new Pane();
-
 
         //all buttons here
 //FIXME Add buttons for all utensils
@@ -35,8 +34,13 @@ public class MyToolbar extends UiDecorator {
         //slider
         Slider slider = new Slider();
 
-        UtensilTemplate pen = new Pen();
-        UtensilTemplate h = new Highlighter();
+        slider.valueProperty().addListener((obs, oldVal, newVal) -> {
+
+            System.out.println("Val: " + newVal);
+        });
+
+        UtensilTemplate pen = new Pen(gc);
+        UtensilTemplate h = new Highlighter(gc);
 
 
         //listner for button 1
@@ -72,9 +76,14 @@ public class MyToolbar extends UiDecorator {
             System.out.println("LB5 pressed");
         });
 
+
+
     }
 
-    //public
+    public void newTool(UtensilTemplate utensil) {
+        utensil.makeUtensil();
+        gc.setGlobalAlpha(utensil.getTransparency());
 
+    }
 
 }
