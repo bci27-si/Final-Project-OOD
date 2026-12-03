@@ -31,13 +31,16 @@ public class UiDecorator extends Application {
 
         // move logic to pad to set dimensions on
         // Set the size of tha main window
-        Scene scene = new Scene(root, 700, 800);
+        Scene scene = new Scene(root, 800, 800);
 
         stage.setScene(scene);
         // create a canvas
         // below is the javafx canvas - get pad size with getter question
-        Canvas canvas = new Canvas(800, 600);
+        Canvas canvas = new Canvas(800, 800);
         root.getChildren().add(canvas);
+
+        MyToolbar t =  new MyToolbar();
+        t.MyBar(scene);
 
         // create a layout
 

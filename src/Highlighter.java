@@ -4,7 +4,7 @@ public class Highlighter extends UtensilTemplate {
 
 
     @Override
-    public String utensilWidth(GraphicsContext gc) {
+    public String utensilWidth() {
         this.width = 10.0;
         // in px, scale of 100
 
@@ -12,7 +12,7 @@ public class Highlighter extends UtensilTemplate {
     }
 
     @Override
-    public String utensilTransparency(GraphicsContext gc) {
+    public String utensilTransparency() {
         // scale of 10
         this.transparency = 5.0;
 

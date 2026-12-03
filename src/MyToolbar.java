@@ -1,17 +1,19 @@
+import javafx.scene.Scene;
+import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.control.Button;
 import javafx.scene.control.Slider;
 import javafx.scene.layout.Pane;
 
-public class Toolbar extends UiDecorator {
+public class MyToolbar extends UiDecorator {
 
 
-    public Toolbar() {
-
-
+    public void MyBar(Scene scene) {
         //toolbar
         //FIXME Find something better thats same concept
 
         Pane tools = new Pane();
+
+
         //all buttons here
 //FIXME Add buttons for all utensils
         // Pen, PenX, Highlighter, HighlighterX
@@ -24,14 +26,33 @@ public class Toolbar extends UiDecorator {
 // add the tools for
         tools.getChildren().addAll(LB1, LB2, LB3, LB4, LB5);
 
+        // Possible future updates-- Button(String text, Node icon);
+
+
+        // container for slider
+        // probably not necessary
+
+        //slider
+        Slider slider = new Slider();
+
+        UtensilTemplate pen = new Pen();
+        UtensilTemplate h = new Highlighter();
+
 
         //listner for button 1
         LB1.setOnAction(e ->{
+
+            // just setup the pen here
+            pen.makeUtensil();
+
             System.out.println("LB1 pressed");
         });
 
         //listner for button 2
         LB2.setOnAction(e ->{
+
+            h.makeUtensil();
+
             System.out.println("LB2 pressed");
         });
 
@@ -51,18 +72,9 @@ public class Toolbar extends UiDecorator {
             System.out.println("LB5 pressed");
         });
 
-
-        // Possible future updates-- Button(String text, Node icon);
-
-
-        // container for slider
-        // probably not necessary
-
-        //slider
-        Slider slider = new Slider();
-
-
     }
+
+    //public
 
 
 }

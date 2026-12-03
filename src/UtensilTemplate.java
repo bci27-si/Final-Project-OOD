@@ -1,12 +1,6 @@
 import javafx.scene.canvas.GraphicsContext;
+import javafx.scene.paint.Color;
 
-/**
- * Utensil Template parent class, contains methods:
- * String makeUtensil()
- * String utensilWidth()
- * String utensilTransparency()
- *
- */
 // change to template with the most basic things inthe template
 public abstract class UtensilTemplate {
 
@@ -19,37 +13,41 @@ public abstract class UtensilTemplate {
     /*
     line width - stroke attribute graphics context javafx
      */
-    public String makeUtensil(GraphicsContext gc){
-
-        utensilWidth(gc);
-        utensilTransparency(gc);
+    public String makeUtensil(){
+        useColor();
+        utensilWidth();
+        utensilTransparency();
 
         return "Utensil: Width: " + width + " Transparency: " + transparency;
     }
 
-    public abstract String utensilWidth(GraphicsContext gc);
-    public abstract String utensilTransparency(GraphicsContext gc);
+    public abstract String utensilWidth();
+    public abstract String utensilTransparency();
 
     //=========================
+    GraphicsContext gc;
 
+
+    public void useColor(){
+
+        gc.setFill(Color.BLACK);
+        gc.setStroke(Color.BLACK);
+
+    }
+
+    public double getWidth(){
+        return width;
+    }
+
+    public double getTransparency() {
+        return transparency;
+    }
 }
-    /*
-    UtensilTemplate(double width, double transparency) {
-        this.width = width;
-        this.transparency = transparency;
-    }
-    */
 
-/*
-    public String utensilWidth(double wth){
-
-
-        return "Utensil Width: " + wth;
-    }
-
-    public String utensilTransparency(double transparency){
-
-
-        return "Utensil Transparency: " + transparency;
-    }
-*/
+/**
+ * Utensil Template parent class, contains methods:
+ * String makeUtensil()
+ * String utensilWidth()
+ * String utensilTransparency()
+ *
+ */

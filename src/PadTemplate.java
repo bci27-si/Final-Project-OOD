@@ -25,6 +25,19 @@ public class PadTemplate {
 
      */
 
+    public void displayBackground(){
+
+    }
+
+    public void createCanvas(){
+
+    }
+
+    public void useInput(){
+
+
+    }
+
     public int gridSnap(){
         if(!hasGridSnap){
             // sets snapping logic for invisible grid
@@ -42,25 +55,6 @@ public class PadTemplate {
     // Below setup the boolean getters and setters
 
     //=========================
-
-    public boolean getHasGrid(){
-        return this.hasGrid;
-    }
-
-    public void setHasGrid(boolean hasGrid){
-        this.hasGrid = hasGrid;
-    }
-
-    //=========================
-
-    public boolean getHasLines(){
-        return this.hasLines;
-    }
-
-    public void setHasLines(boolean hasLines){
-        this.hasLines = hasLines;
-    }
-
 
 
 
